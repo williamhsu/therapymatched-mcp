@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.therapymatched/directory",
+  "description": "Search 193,000+ US therapists by location, specialty, insurance and fees; compare full profiles.",
+  "title": "TherapyMatched therapist finder",
+  "version": "1.0.0",
+  "websiteUrl": "https://therapymatched.com/ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://therapymatched.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/williamhsu/therapymatched-mcp",
+    "source": "github"
+  }
+}

@@ -2,6 +2,8 @@
 
 # TherapyMatched MCP Server (free, no key)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-williamhsu-therapymatched-mcp-618559b4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-williamhsu-therapymatched-mcp-618559b4)
+
 A free, public [Model Context Protocol](https://modelcontextprotocol.io) server for finding a therapist in the US, from [TherapyMatched](https://therapymatched.com) (therapymatched.com).
 
 TherapyMatched is a directory of about 193,000 US therapists and counselling practices, matched to the federal NPI registry. The MCP server lets an AI assistant shop around for someone: search by place and by what they want help with, filter by insurance or sliding-scale fees, then open full profiles (specialties, methods, insurance, fees, telehealth states, licence, how to book).
